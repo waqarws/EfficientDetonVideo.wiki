@@ -1,0 +1,1 @@
+This uses a function that takes in the bounding boxes of two detected persons and calculates based on the areas of the bounding boxes and the area of the intersection of the bounding boxes if the two persons are too close.
